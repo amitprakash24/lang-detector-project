@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: Inter, system-ui, sans-serif;
+  background: #f4f7fb;
+  color: #111827;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+.app-shell {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.app-header h1 {
+  margin: 0 0 12px;
+  font-size: clamp(2rem, 2.5vw, 2.8rem);
+}
+
+.app-header p {
+  margin: 0;
+  color: #475569;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.7;
+}
+
+.form-panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.detector-form,
+.result-panel {
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 24px;
+  box-shadow: 0 18px 60px rgba(15, 23, 42, 0.08);
+}
+
+.detector-form label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.detector-form textarea {
+  width: 100%;
+  min-height: 240px;
+  border: 1px solid #d2d7df;
+  border-radius: 16px;
+  padding: 16px;
+  resize: vertical;
+  line-height: 1.6;
+  color: #0f172a;
+}
+
+.detector-form button {
+  margin-top: 18px;
+  width: 100%;
+  padding: 14px 18px;
+  border: none;
+  border-radius: 14px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.detector-form button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.detector-form button:disabled {
+  background: #93c5fd;
+  cursor: wait;
+}
+
+.error-box {
+  background: #ffe4e6;
+  color: #9f1239;
+  border: 1px solid #fecdd3;
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 18px;
+}
+
+.language-output h2 {
+  margin-top: 0;
+}
+
+.help-text {
+  margin-top: 18px;
+  color: #475569;
+  line-height: 1.7;
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    padding: 18px;
+  }
+
+  .form-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .detector-form,
+  .result-panel {
+    padding: 20px;
+  }
+
+  .detector-form textarea {
+    min-height: 200px;
+  }
+}
